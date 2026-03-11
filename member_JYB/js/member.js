@@ -23,25 +23,25 @@ function validateForm(){
 
     const x=document.forms["member"]["name"].value;
     if (x==null || x==""){
-        alert("이름을 입력 해주세요.");
+        alert("이름을 입력하세요.");
         return false;
     }
 
     const y=document.forms["member"]["tel"].value;
     if (y==null || y==""){
-        alert("전화번호를 입력하세요");
+        alert("전화번호를 입력하세요.");
         return false;
     }
 
     const y1=document.forms["member"]["email"].value;
     if (y1==null || y1==""){
-        alert("Email을 입력하세요");
+        alert("Email을 입력하세요.");
         return false;
     }
 
     const e=document.forms["member"]["address"].value;
     if (e==null || e==""){
-        alert("주소를 입력하세요");
+        alert("주소를 입력하세요.");
         return false;
     }
 
